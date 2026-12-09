@@ -1,16 +1,16 @@
 ## 🚀 About Me
 
-I’m currently completing the London School of Economics and Political Science (LSE) Data Analytics Career Accelerator, enhancing my skills in Excel, Tableau, SQL, Python, R.
+I recently completed the London School of Economics and Political Science (LSE) Data Analytics Career Accelerator, enhancing my skills in Excel, Tableau, SQL, Python, R.
 
-I’m looking to transition into a formal data analyst role, following a decade of working in NHS management. I’m particularly interested in Charity, Energy, and Healthtech organisations.
+I’m looking to transition into a formal data analyst role, following a decade of working in NHS management. I’m particularly interested in Charity and Not-For-Profit sector, Healthtech, and the Energy industry.
 
 ## 📁 My Projects
 
 - **[Analysing Gaps between Estimated Dementia Prevalence and Recorded Diagnoses](https://github.com/LuDaWhi/Dementia-Prevalence_and_Diagnosis_Analysis)**  
 Exploratory data analysis project using Excel and SQL to inspect, prepare, and analyse data on the estimated dementia prevalence, recorded diagnoses, diagnosis rates, and diagnosis gaps nationally and of each ICB location.
 
-- **[Analysing Customer Loyalty, Segmentation, and Sentiment for a Games Retailer](https://github.com/LuDaWhi/Games-Retailer-Customer-Analysis)**  
-Exploratory and predictive data analysis project using Python (pandas, NumPy, scikit-learn, NLTK, TextBlob, Matplotlib, Seaborn) and R to identify the factors that drive customer loyalty, segment customers for targeted marketing, evaluate customer sentiment through natural language processing, and assess whether loyalty point accumulation can be predicted accurately.
+- **[Analysing the Membership Base of a Scientific Society](https://github.com/LuDaWhi/Scientific-Society-Member-Analysis)**  
+Applied analytics project completed in partnership with SETAC Europe as part of the LSE Data Analytics Career Accelerator. The project explored membership health, retention, the member lifecycle, engagement, and member groups to help support data-informed decision-making.
 
 - **[Analysing NHS Primary Care Appointment Capacity and Utilisation](https://github.com/LuDaWhi/NHS-Appointment-Analysis)**  
 Exploratory data analysis project using Python (pandas, NumPy, Matplotlib, Seaborn) to clean, prepare, analyse, and visualise insights into national and regional appointment demand, capacity utilisation, and “did not attend” (DNA) rates across NHS primary care.
