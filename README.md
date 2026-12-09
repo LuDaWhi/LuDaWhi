@@ -1,6 +1,6 @@
 ## 🚀 About Me
 
-I recently completed the London School of Economics and Political Science (LSE) Data Analytics Career Accelerator, enhancing my skills in Excel, Tableau, SQL, Python, R.
+I recently completed the Data Analytics Career Accelerator at the London School of Economics and Political Science (LSE), enhancing my skills in Excel, Tableau, SQL, Python, R.
 
 I’m looking to transition into a formal data analyst role, following a decade of working in NHS management. I’m particularly interested in Charity and Not-For-Profit sector, Healthtech, and the Energy industry.
 
