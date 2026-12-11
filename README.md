@@ -6,11 +6,11 @@ I’m looking to transition into a formal data analyst role, following a decade 
 
 ## 📁 My Projects
 
-- **[Analysing Gaps between Estimated Dementia Prevalence and Recorded Diagnoses](https://github.com/LuDaWhi/Dementia-Prevalence_and_Diagnosis_Analysis)**  
-Exploratory data analysis project using Excel and SQL to inspect, prepare, and analyse data on the estimated dementia prevalence, recorded diagnoses, diagnosis rates, and diagnosis gaps nationally and of each ICB location.
-
 - **[Analysing the Membership Base of a Scientific Society](https://github.com/LuDaWhi/Scientific-Society-Member-Analysis)**  
 Applied analytics project completed in partnership with SETAC Europe as part of the LSE Data Analytics Career Accelerator. The project explored membership health, retention, the member lifecycle, engagement, and member groups to help support data-informed decision-making.
+
+- **[Analysing Gaps between Estimated Dementia Prevalence and Recorded Diagnoses](https://github.com/LuDaWhi/Dementia-Prevalence_and_Diagnosis_Analysis)**  
+Exploratory data analysis project using Excel and SQL to inspect, prepare, and analyse data on the estimated dementia prevalence, recorded diagnoses, diagnosis rates, and diagnosis gaps nationally and of each ICB location.
 
 - **[Analysing NHS Primary Care Appointment Capacity and Utilisation](https://github.com/LuDaWhi/NHS-Appointment-Analysis)**  
 Exploratory data analysis project using Python (pandas, NumPy, Matplotlib, Seaborn) to clean, prepare, analyse, and visualise insights into national and regional appointment demand, capacity utilisation, and “did not attend” (DNA) rates across NHS primary care.
